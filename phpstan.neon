@@ -1,0 +1,25 @@
+includes:
+    - ./vendor/larastan/larastan/extension.neon
+
+parameters:
+    paths:
+        - app/
+        - config/
+        - database/
+        - routes/
+        - tests/
+
+    # 0 is the lowest; 9 is the highest.
+    level: 6
+
+    # Treat PHPDoc types strictly.
+    treatPhpDocTypesAsCertain: true
+
+    ignoreErrors:
+        # The HasFactory template binding IS documented on App\Models\Proverb via
+        # the @use tag; this scoped rule exists only because Larastan 3.x trait
+        # stubs for Laravel 13 prevent template inference for this single trait.
+        -
+            identifier: missingType.generics
+            message: '#uses generic trait Illuminate\\Database\\Eloquent\\Factories\\HasFactory#'
+            path: app/Models/Proverb.php
