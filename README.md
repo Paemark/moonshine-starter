@@ -84,7 +84,7 @@ php artisan serve
 ```
 
 The application will be available at `http://127.0.0.1:8000`. The admin panel is located at `http://127.0.0.1:8000/admin`.
-        - Username: admin@example.com
+        - Username: <admin@example.com>
         - Password: password
 
 ## Architecture & Conventions
@@ -174,8 +174,3 @@ The project uses GitHub Actions (`.github/workflows/ci.yml`) to enforce:
 ## License
 
 Copyright © 2026 PMD SaaS Starter. All rights reserved.
-# litcal
-# moonshine-v2
-# moonshine-v2
-# leads
-# moonshine-starter
